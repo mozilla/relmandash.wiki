@@ -1,6 +1,0 @@
-Installing Relmandash on Ubuntu Server 
-
-Install Ubuntu Package Dependencies
-sudo apt-get install git build-essential libpq-dev python-dev
-
-
